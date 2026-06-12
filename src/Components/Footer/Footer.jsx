@@ -28,9 +28,15 @@ const Footer = () => {
           © 2026 Uday Sawant. All rights reserved.
         </p>
         <div className="footer-bottom-right">
-          <p>Term of Services</p>
-          <p>Privacy Policy</p>
-          <p>Connect with me</p>
+          <a href="#">
+            <p>Term of Services</p>
+          </a>
+          <a href="">
+            <p>Privacy Policy</p>
+          </a>
+          <a href="">
+            <p>Connect with me</p>
+          </a>
         </div>
       </div>
     </div>

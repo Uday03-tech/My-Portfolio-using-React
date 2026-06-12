@@ -53,6 +53,18 @@
     gap: 30px;
     margin-bottom: 10px;
 }
+.footer-bottom-right a{
+    text-decoration: none;
+    color: white;
+}
+
+.footer-bottom-right a:visited{
+    color: white;
+}
+
+.footer-bottom-right a:hover{
+    color: #B415FF;
+}
 .footer-email-input:hover{
     border: 2px solid white;
 }
