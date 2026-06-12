@@ -1,6 +1,6 @@
 import React from "react";
 import "./Footer.css";
-import footer_logo from "../../assets/footer_logo.svg";
+import footer_logo from "../../assets/uday_logo.png";
 import user_icon from "../../assets/user_icon.svg";
 
 const Footer = () => {
@@ -8,7 +8,7 @@ const Footer = () => {
     <div className="footer">
       <div className="footer-top">
         <div className="footer-top-left">
-          <img src={footer_logo} alt="" />
+          <img src={footer_logo} alt="Uday Logo" className="footer-logo" />
           <p>
             Frontend Developer from Pune, India, passionate about creating
             modern web applications and delivering exceptional user experiences.
