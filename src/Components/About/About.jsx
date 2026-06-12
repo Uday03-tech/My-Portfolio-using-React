@@ -18,10 +18,18 @@ const About = () => {
         <div className="about-right">
           <div className="about-para">
             <p>
-             I am a passionate Frontend Developer currently pursuing a Master's in Computer Science. I enjoy building responsive, user-friendly, and modern web applications using React.js, TypeScript, JavaScript, HTML, CSS, and Tailwind CSS.
+              I am a passionate Frontend Developer currently pursuing a Master's
+              in Computer Science. I enjoy building responsive, user-friendly,
+              and modern web applications using React.js, TypeScript,
+              JavaScript, HTML, CSS, and Tailwind CSS.
             </p>
             <p>
-              My enthusiasm for web development drives me to continuously learn new technologies and improve my skills. Through academic, personal, and collaborative projects, I have gained hands-on experience creating intuitive user interfaces and delivering seamless digital experiences that prioritize both functionality and design.
+              My enthusiasm for web development drives me to continuously learn
+              new technologies and improve my skills. Through academic,
+              personal, and collaborative projects, I have gained hands-on
+              experience creating intuitive user interfaces and delivering
+              seamless digital experiences that prioritize both functionality
+              and design.
             </p>
           </div>
           <div className="about-skills">
