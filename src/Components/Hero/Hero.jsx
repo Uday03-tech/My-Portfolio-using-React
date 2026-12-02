@@ -26,7 +26,7 @@ const Hero = () => {
         </div>
 
         <a
-          href="/Uday_Sawant_Frontend_Developer_Resume.pdf"
+          href="/Uday_Sawant_Full_Stack_Developer_Resume.pdf"
           target="_blank"
           rel="noopener noreferrer"
           className="hero-resume"
